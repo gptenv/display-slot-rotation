@@ -1,0 +1,36 @@
+{
+  "request": {
+    "program": [
+      {
+        "id": "a",
+        "seconds": 5,
+        "plays": 2
+      },
+      {
+        "id": "b",
+        "seconds": 7,
+        "plays": 1
+      }
+    ]
+  },
+  "result": {
+    "duration_seconds": 17,
+    "sequence": [
+      {
+        "id": "a",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "id": "b",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "id": "a",
+        "start": 12,
+        "end": 17
+      }
+    ]
+  }
+}
